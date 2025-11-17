@@ -1,4 +1,4 @@
-# Visualization-of-Electroweak-Phase-Transition-Simulations
+# Visualization of Electroweak Phase Transition Simulations
 
 This repository provides a lattice-based numerical results for simulating electroweak first-order phase transitions. Bubble configurations are generated using CosmoTransitions, and the subsequent real-time evolution is implemented in Python + CUDA, enabling efficient studies of bubble expansion, collision dynamics, and the resulting gravitational-wave signals.
 
