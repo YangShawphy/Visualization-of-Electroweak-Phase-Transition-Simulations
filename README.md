@@ -1,8 +1,8 @@
 # Visualization-of-Electroweak-Phase-Transition-Simulations
 
-This repository provides a lattice-based numerical framework for simulating electroweak first-order phase transitions. Bubble configurations are generated using CosmoTransitions, and the subsequent real-time evolution is implemented in Python + CUDA, enabling efficient studies of bubble expansion, collision dynamics, and the resulting gravitational-wave signals.
+This repository provides a lattice-based numerical results for simulating electroweak first-order phase transitions. Bubble configurations are generated using CosmoTransitions, and the subsequent real-time evolution is implemented in Python + CUDA, enabling efficient studies of bubble expansion, collision dynamics, and the resulting gravitational-wave signals.
 
-## Runtime Configuration
+## Computational Resources
 
 GPU: NVIDIA RTX 4090
 
@@ -10,7 +10,7 @@ CPU: AMD Ryzen 9 9950X
 
 Memory: 48 GB RAM
 
-These configurations ensure stable and efficient execution for large-volume lattice simulations.
+These devices ensure stable and efficient execution for large-volume lattice simulations.
 
 ## References
 
